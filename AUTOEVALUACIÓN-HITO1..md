@@ -1,0 +1,4 @@
+*vídeo piero evitando paredes:* https://youtu.be/a2T9QFzgy-o
+*vídeo análisis de partes del piero:* https://www.youtube.com/watch?v=gFv8reBASm4&ab_channel=CarlosPovedanoHerrera
+
+*Experiencia personal sobre la misma: * A partir de los las clases, donde se han empezado a diseñar los subprogramas leds, luces, motores y sensores y la unión de todos ellos en el programa evadirparedes.slx, se ha investigado y probado en el piero los resultados hasta conseguir su funcionamiento. Destacan los sensores que se han tenido que calibrar mediando bloques de ganancia comparando las medidas reales con la regla y un display para cada sensor en Simulink.
