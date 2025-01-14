@@ -33,7 +33,7 @@ El siguiente paso es determinar las zonas muertas y saturación de los motores .
 Para obtener un modelo de las funciones de transferencia de los motores, generamos una rampa de identificación y la reproducimos en Piero, logrando que los valores se reflejaran en "workspace". Con estos datos, utilizamos la aplicación "System identification" para calcular las funciones de transferencia de cada motor y crear un modelo basado en ellas. 
 
 
-**Autoevaluación: **
+**Autoevaluación:**
 8/10 ya que se han comprendido las tareas a realizar y realizado con éxito cada una de ellas. 
 
 
