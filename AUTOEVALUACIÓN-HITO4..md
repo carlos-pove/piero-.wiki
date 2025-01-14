@@ -1,32 +1,75 @@
-*Funciones de transferencia discretas: *
+**Funciones de transferencia discretas:**
 
 ![image](https://github.com/user-attachments/assets/e2714019-90fe-4de3-acff-fd805b1b88dc)
 
 
-*Elección Función de transferencia rueda izquierda: *
+**Elección Función de transferencia rueda izquierda:**
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 52 36_0af1b803](https://github.com/user-attachments/assets/1820e982-3037-4d1f-90ea-f006a13815ef)
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 52 51_7da64220](https://github.com/user-attachments/assets/74e2a293-b205-42b7-a361-a1037ed482ea)
 
 
-*Elección función de transferencia rueda derecha: *
+**Elección función de transferencia rueda derecha:**
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 56 05_7fd64a3c](https://github.com/user-attachments/assets/333ff333-e1bb-4423-9e5d-37fa4a126d17)
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 56 20_4ea3f1c0](https://github.com/user-attachments/assets/1ea14173-65da-4f5a-9531-c0f4d51431ef)
 
-*Gráficas de los controladores de velocidad discretos sincronizados, izquierdo y derecho respectivamente: *
+**Configuración PID cinemática Z:**
 
-![Imagen de WhatsApp 2024-12-10 a las 05 57 35_5b11c6d6](https://github.com/user-attachments/assets/4d701227-04cd-48c7-a8b7-e93cb9fb8851)
+![image](https://github.com/user-attachments/assets/ff07d3ea-2ac6-47f2-928b-056a9d9f6801)
 
-![Imagen de WhatsApp 2024-12-10 a las 06 00 53_77965750](https://github.com/user-attachments/assets/a7a54488-71ff-4ed8-a7fd-c7c79fe8c0f8)
+![image](https://github.com/user-attachments/assets/9b6e77d3-85bb-4f28-b21f-cea5c9ce1277)
 
-*Gráficas de los controladores de posición discretos sincronizados, izquierdo y derecho respectivamente: *
+**Configuración PID para modelo de posición:**
 
-![Imagen de WhatsApp 2024-12-10 a las 06 33 30_7b7d2b41](https://github.com/user-attachments/assets/cef8708a-7722-4d5c-ac1c-1599bd2cd9d1)
+![image](https://github.com/user-attachments/assets/d9bb541b-c347-42a1-883c-6ca1fc59fce0)
 
-![Imagen de WhatsApp 2024-12-15 a las 05 37 37_70dd3a8c](https://github.com/user-attachments/assets/984645d1-758e-4851-bd7d-d82a69fd7088)
+![image](https://github.com/user-attachments/assets/3cbea91f-0955-4260-b2fc-a0bfcfd3b16e)
+
+**Piero recorriendo un metro con el modelo de posición:**
+
+https://github.com/user-attachments/assets/2fde1022-f6f9-4c42-aa6b-bb1ac0bcef22
+
+**Configuración PID para el modelo de velocidad:**
+
+![image](https://github.com/user-attachments/assets/30ef178b-f1e4-482e-b450-2b485e3d8caf)
+
+**XY Graph simulando el modelo de velocidad para que Piero de una vuelta en 10s:**
+![image](https://github.com/user-attachments/assets/0fc3dd47-b280-47f9-8d44-94b999a7105b)
+
+**Vídeo donde Piero da una vuelta en 10s con el modelo de velocidad:**
+
+https://github.com/user-attachments/assets/7808b5c9-6735-4f7a-a60a-665f9e784e9e
+
+**Configuración del PID para el modelo posición angular:**
+
+![image](https://github.com/user-attachments/assets/8650ccd0-7fba-4d6e-bfd3-b14a4d4605f3)
+
+**Visualización de la simulación en XY Graph donde piero da una vuelta y mantiene su misma orientación:**
+![image](https://github.com/user-attachments/assets/c4ffc9ab-4f28-47f6-a2fa-6308f4054cd6)
+
+**Vídeo de Piero manteniendo su posición angular después de realizar un giro:**
+
+
+https://github.com/user-attachments/assets/3f93caf4-407c-4154-b8fa-61516611aabd
+
+**Señal de la velocidad lineal para Piero saliendo de clase:**
+![image](https://github.com/user-attachments/assets/49a77b09-3a3e-42de-8cb0-ec2424d41616)
+
+
+**Señal de la orientación para Piero saliendo de clase:**
+![image](https://github.com/user-attachments/assets/2aec034b-9e64-4570-8972-1572397bd3f6)
+
+
+**XY Graph de la simulación para Piero saliendo de clase:**
+![image](https://github.com/user-attachments/assets/73096280-c360-41a4-a7b3-253e7b6952ae)
+
+
+**Video de Piero saliendo de clase:**
+
+https://youtu.be/deJ0X0cX03w
 
 
 
