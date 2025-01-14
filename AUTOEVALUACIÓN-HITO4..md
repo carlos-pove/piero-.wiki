@@ -71,5 +71,18 @@ https://github.com/user-attachments/assets/3f93caf4-407c-4154-b8fa-61516611aabd
 
 https://youtu.be/deJ0X0cX03w
 
+**Experiencia Personal:**
+
+Estimamos las funciones de transferencia en tiempo discreto, evaluando diferentes combinaciones de polos y ceros para cada rueda. Elegimos las funciones basándonos en su simplicidad, porcentaje de acierto y fiabilidad. Para la rueda izquierda, elegimos la función con dos polos y un cero, mientras que para la rueda derecha la de un polo y ningún cero. Estas funciones las implementamos en un nuevo modelo basado en las funciones de transferencias nuevas., configurando además todos los subprogramas necesarios para trabajar en tiempo discreto.
+
+Se actualizó el controlador PID en cinemáticaZ, ajustando su dominio temporal a "discrete time" y resintonizándolo para cumplir con las especificaciones del HITO 3.
+
+A continuación, desarrollamos un modelo de posición donde podremos introducir la consignia en metros, adaptando las unidades de velocidad y configurando los PID de cada rueda. Realizamos simulaciones y pruebas en Piero para validar el modelo. Posteriormente, ajustamos el modelo de velocidad, modificamos el PID y probamos Piero hardware.
+
+Finalmente, creamos un modelo para controlar la posición angular de Piero, configurando un controlador más lento teniendo en cuenta que va a estar en el suelo en vez de en el aire, por lo que un tiempo de subida más lento será mas apropiado. Tras validar el funcionamiento con simulaciones y pruebas en el hardware ya podemos generar las señales para la velocidad lineal y orientación, finalizando con una simulación final de Piero saliendo de clase.
+
+**Autoevaluación:**
+
+7/10 ya que se ha realizado todas las tareas pedidas en este HITO aunque con algunas carencias como que Piero no se para al salirse de clase, sino que sigue andando hasta chocar con el primer obstáculo.
 
 
