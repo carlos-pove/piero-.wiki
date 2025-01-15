@@ -83,6 +83,6 @@ Finalmente, creamos un modelo para controlar la posición angular de Piero, conf
 
 **Autoevaluación:**
 
-7/10 ya que se ha realizado todas las tareas pedidas en este HITO aunque con algunas carencias como que Piero no se para al salirse de clase, sino que sigue andando hasta chocar con el primer obstáculo.
+7/10 ya que se ha realizado todas las tareas pedidas en este HITO aunque con algunas carencias como que Piero no se para al salirse de clase, sino que sigue andando hasta chocar con el primer obstáculo. Además he ha tenido que corregir el último giro para compensar la desviación que tiene al ir recto.
 
 
