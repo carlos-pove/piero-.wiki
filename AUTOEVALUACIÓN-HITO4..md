@@ -1,3 +1,17 @@
+**Método de obtención de funciones de transferencia discretas:**
+
+![image](https://github.com/user-attachments/assets/5e4210a3-3501-40f5-8d04-90aff233f35e)
+
+![image](https://github.com/user-attachments/assets/c35ee76d-ca56-4e2a-a40d-5e3de528af25)
+
+![image](https://github.com/user-attachments/assets/3279933b-855a-4d0e-86a0-cd6b8750d574)
+
+![image](https://github.com/user-attachments/assets/a20b1632-92b5-4a0e-a17a-f5bcc3c4ae91)
+
+![image](https://github.com/user-attachments/assets/03b59cd1-8320-4161-9814-a07e4df0ca6c)
+
+
+
 **Funciones de transferencia discretas:**
 
 ![image](https://github.com/user-attachments/assets/e2714019-90fe-4de3-acff-fd805b1b88dc)
@@ -65,6 +79,11 @@ https://github.com/user-attachments/assets/3f93caf4-407c-4154-b8fa-61516611aabd
 
 **XY Graph de la simulación para Piero saliendo de clase:**
 ![image](https://github.com/user-attachments/assets/73096280-c360-41a4-a7b3-253e7b6952ae)
+
+**XY Graph real para que Piero salga de clase:**
+
+![image](https://github.com/user-attachments/assets/aa43253a-5158-4853-8153-e156468aa0d1)
+
 
 
 **Video de Piero saliendo de clase:**
