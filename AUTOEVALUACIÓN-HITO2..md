@@ -15,6 +15,30 @@ https://github.com/user-attachments/assets/2dd3540b-750b-4a9b-9803-107bde5cb0b6
 
 https://github.com/user-attachments/assets/341b530c-e3c0-45aa-80c6-13d9be1bedaa
 
+**Método de obtención de las funciones de transferencia con System Identification**
+
+![image](https://github.com/user-attachments/assets/3d987541-2743-4915-b993-9794f0695eea)
+
+![image](https://github.com/user-attachments/assets/4cc5aad4-f1bb-4baf-ba57-952f137acdb3)
+
+![image](https://github.com/user-attachments/assets/f6261941-70ee-438b-9b96-9d8e01af73fb)
+
+![image](https://github.com/user-attachments/assets/c18d01cb-8db4-488a-86bf-7be56ced9847)
+
+![image](https://github.com/user-attachments/assets/2b89d803-a874-4ed7-9678-e9e2eec20ae4)
+
+![image](https://github.com/user-attachments/assets/8dafda7d-dbda-4ae3-b28d-231f68a9ad77)
+
+![image](https://github.com/user-attachments/assets/f3ce5f47-6fc3-4b24-ae1f-f75df32c744b)
+
+![image](https://github.com/user-attachments/assets/79f04ea9-6b49-490e-98f0-9d6cfe1aa70a)
+
+![image](https://github.com/user-attachments/assets/50be2a25-ef96-43e2-9746-eab3ccdd7800)
+
+![image](https://github.com/user-attachments/assets/2b14e9e5-002d-4a36-9cf9-d58a728a6cbd)
+
+![image](https://github.com/user-attachments/assets/c20a5a6f-7c8d-4663-a0d6-87542177374d)
+
 
 
 **Funciones de transferencia obtenidas:**
