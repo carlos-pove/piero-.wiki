@@ -4,6 +4,18 @@
 
 ![image](https://github.com/user-attachments/assets/c35ee76d-ca56-4e2a-a40d-5e3de528af25)
 
+**Time plot rueda izquierda**
+
+![Imagen de WhatsApp 2025-01-23 a las 03 00 53_c6bec380](https://github.com/user-attachments/assets/4bf6e3d6-a215-4b75-9c82-1f3e838aeb50)
+![Imagen de WhatsApp 2025-01-23 a las 03 00 53_84da070b](https://github.com/user-attachments/assets/9640f20d-a5aa-4c22-8f32-593aef4d7c1b)
+
+**Time plot rueda derecha**
+
+![Imagen de WhatsApp 2025-01-23 a las 03 00 34_4d504eec](https://github.com/user-attachments/assets/aeade8e9-ee0e-4f7a-834b-6a27963d3349)
+![Imagen de WhatsApp 2025-01-23 a las 03 00 35_e85603af](https://github.com/user-attachments/assets/7d5fa627-db8c-43a9-9b2a-794c1f600ff8)
+
+
+
 ![image](https://github.com/user-attachments/assets/3279933b-855a-4d0e-86a0-cd6b8750d574)
 
 ![image](https://github.com/user-attachments/assets/a20b1632-92b5-4a0e-a17a-f5bcc3c4ae91)
@@ -23,12 +35,16 @@
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 52 51_7da64220](https://github.com/user-attachments/assets/74e2a293-b205-42b7-a361-a1037ed482ea)
 
+En la rueda izquierda cogemos dos polos y un cero. Aunque es preferible no escoger ningún cero, es la que mejor se asemeja.
+
 
 **Elección función de transferencia rueda derecha:**
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 56 05_7fd64a3c](https://github.com/user-attachments/assets/333ff333-e1bb-4423-9e5d-37fa4a126d17)
 
 ![Imagen de WhatsApp 2024-12-10 a las 04 56 20_4ea3f1c0](https://github.com/user-attachments/assets/1ea14173-65da-4f5a-9531-c0f4d51431ef)
+
+En la rueda derecha, aunque va un poco retrasada, tiene un mejor valor medio, ya que en las otras dos el valor medio intenta compensar la sobre oscilación, por lo que es más fiable
 
 **Configuración PID cinemática Z:**
 
